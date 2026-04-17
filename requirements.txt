@@ -1,0 +1,18 @@
+# Core dependencies
+pdfplumber>=0.10.0       # PDF text extraction
+numpy>=1.24.0            # ANN math
+matplotlib>=3.7.0        # Training curves & plots
+
+# Jupyter (for running ann_model.ipynb)
+notebook>=7.0.0
+ipykernel>=6.0.0
+
+# OCR fallback (optional — only needed for scanned/image-based PDFs)
+# Uncomment if your resumes are scanned:
+pdf2image>=1.16.0
+pytesseract>=0.3.10
+Pillow>=9.0.0
+# Also install Tesseract-OCR system binary:
+#   Ubuntu/Debian: sudo apt install tesseract-ocr
+#   macOS:         brew install tesseract
+#   Windows:       https://github.com/UB-Mannheim/tesseract/wiki
